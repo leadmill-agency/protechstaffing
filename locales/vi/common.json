@@ -51,8 +51,9 @@
       "temporaryStaffing": "Nhân Sự Tạm Thời",
       "tempToHire": "Tạm Thời Sang Chính Thức",
       "directPlacement": "Tuyển Dụng Trực Tiếp",
-      "contractStaffing": "Nhân Sự Hợp Đồng",
-      "onSiteManagement": "Quản Lý Tại Chỗ"
+      "payrollServices": "Dịch Vụ Lương",
+      "peo": "PEO",
+      "consulting": "Tư Vấn"
     },
     "industriesHeading": "Ngành Nghề",
     "industries": {

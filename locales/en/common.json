@@ -51,8 +51,9 @@
       "temporaryStaffing": "Temporary Staffing",
       "tempToHire": "Temp-to-Hire",
       "directPlacement": "Direct Placement",
-      "contractStaffing": "Contract Staffing",
-      "onSiteManagement": "On-Site Management"
+      "payrollServices": "Payroll Services",
+      "peo": "PEO",
+      "consulting": "Consulting"
     },
     "industriesHeading": "Industries",
     "industries": {

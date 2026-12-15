@@ -51,8 +51,9 @@
       "temporaryStaffing": "Personal Temporal",
       "tempToHire": "Temporal a Permanente",
       "directPlacement": "Colocación Directa",
-      "contractStaffing": "Personal por Contrato",
-      "onSiteManagement": "Gestión en Sitio"
+      "payrollServices": "Servicios de Nómina",
+      "peo": "PEO",
+      "consulting": "Consultoría"
     },
     "industriesHeading": "Industrias",
     "industries": {

@@ -71,7 +71,8 @@
     "austin": { "city": "Austin, TX", "tag": "Trung Tâm TX", "desc": "Phục vụ Austin, Round Rock, Cedar Park và hành lang sản xuất Trung Texas." },
     "tampa": { "city": "Tampa, FL", "tag": "Tampa Bay", "desc": "Phục vụ Tampa, Clearwater, St. Petersburg và thị trường công nghiệp Tampa Bay." },
     "sanJose": { "city": "San Jose, CA", "tag": "Silicon Valley", "desc": "Nhân sự sản xuất điện tử cho San Jose, Santa Clara, Milpitas và Fremont." },
-    "phoenix": { "city": "Phoenix, AZ", "tag": "Tây Nam", "desc": "Phục vụ Phoenix, Tempe, Mesa và Chandler với nhân sự công nghiệp và kho bãi." }
+    "phoenix": { "city": "Phoenix, AZ", "tag": "Tây Nam", "desc": "Phục vụ Phoenix, Tempe, Mesa và Chandler với nhân sự công nghiệp và kho bãi." },
+    "cincinnati": { "city": "Cincinnati, OH", "tag": "Khu vực CVG", "desc": "Phục vụ vùng Cincinnati và Bắc Kentucky từ Florence, KY, với nhân sự kho bãi, hậu cần và công nghiệp nhẹ." }
   },
   "industriesOverview": {
     "eyebrow": "Ngành Nghề Phục Vụ",

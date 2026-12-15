@@ -17,12 +17,12 @@ export default function robots() {
       ...AI_CRAWLERS.map(userAgent => ({
         userAgent,
         allow: '/',
-        disallow: ['/api/', '/_next/'],
+        disallow: ['/api/'],
       })),
       {
         userAgent: '*',
         allow: '/',
-        disallow: ['/api/', '/_next/'],
+        disallow: ['/api/'],
       },
     ],
     sitemap: 'https://www.protechstaffing.com/sitemap.xml',

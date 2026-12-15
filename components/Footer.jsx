@@ -42,10 +42,11 @@ export default function Footer() {
                 t('footer.services.temporaryStaffing'),
                 t('footer.services.tempToHire'),
                 t('footer.services.directPlacement'),
-                t('footer.services.contractStaffing'),
-                t('footer.services.onSiteManagement'),
+                t('footer.services.payrollServices'),
+                t('footer.services.peo'),
+                t('footer.services.consulting'),
               ].map(s => (
-                <li key={s}><a href="#" className="text-xs text-fog hover:text-white transition-colors">{s}</a></li>
+                <li key={s}><Link href="/employers" className="text-xs text-fog hover:text-white transition-colors">{s}</Link></li>
               ))}
             </ul>
           </div>

@@ -154,10 +154,11 @@ export default function AboutPage() {
             {[
               { key: 'richardson', href: '/locations/richardson-tx' },
               { key: 'bedford', href: '/locations/bedford-tx' },
-              { key: 'austin', href: '/locations' },
-              { key: 'tampa', href: '/locations' },
-              { key: 'sanJose', href: '/locations' },
-              { key: 'phoenix', href: '/locations' },
+              { key: 'austin', href: '/locations/austin-tx' },
+              { key: 'tampa', href: '/locations/tampa-fl' },
+              { key: 'sanJose', href: '/locations/san-jose-ca' },
+              { key: 'phoenix', href: '/locations/phoenix-az' },
+              { key: 'cincinnati', href: '/locations/cincinnati-oh' },
             ].map(({ key, href }) => (
               <Link key={key} href={href} className="group block border border-fog hover:border-carbon bg-white p-6 transition-colors">
                 <div className="flex items-start justify-between mb-3">

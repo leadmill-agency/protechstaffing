@@ -6,7 +6,7 @@
     "ctaPrimary": "Request Workers",
     "ctaRequest1095C": "Request 1095-C Tax Form",
     "ctaSecondary": "Find Jobs",
-    "statChipValue": "36h",
+    "statChipValue": "48h",
     "statChipLabel": "avg. time to first candidate",
     "operatingIn": "Operating in",
     "cities": {
@@ -25,7 +25,7 @@
       "label": "Workers placed"
     },
     "avgTime": {
-      "number": "36h",
+      "number": "48h",
       "label": "Avg. time to first candidate"
     },
     "fillRate": {

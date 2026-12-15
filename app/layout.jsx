@@ -51,9 +51,15 @@ export default function RootLayout({ children }) {
     // These variants tie every spelling people search back to this business.
     alternateName: ['Pro-Tech Staffing', 'ProTech Staffing', 'Pro Tech Staffing', 'Protech Staffing Services'],
     foundingDate: '1996',
+    employee: {
+      '@type': 'Person',
+      name: 'Eric Yan',
+      jobTitle: 'President',
+      sameAs: 'https://www.linkedin.com/in/ericyan-',
+    },
     url: 'https://www.protechstaffing.com',
     logo: 'https://www.protechstaffing.com/logo.png',
-    description: 'Light industrial, electronic manufacturing, warehouse, and supply chain staffing agency serving Dallas-Fort Worth, Tampa FL, San Jose CA, Phoenix AZ, and Cincinnati OH.',
+    description: 'Light industrial, electronic manufacturing, warehouse, and supply chain staffing agency serving Dallas-Fort Worth, Austin TX, Tampa FL, San Jose CA, Phoenix AZ, and Cincinnati OH.',
     telephone: '+1-972-234-0505',
     email: 'info@protechstaffing.com',
     address: {

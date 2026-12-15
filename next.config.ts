@@ -8,6 +8,8 @@ const nextConfig: NextConfig = {
   },
   async redirects() {
     return [
+      // One copy of the site: send protechstaffing.com to www
+      { source: '/:path*', has: [{ type: 'host', value: 'protechstaffing.com' }], destination: 'https://www.protechstaffing.com/:path*', permanent: true },
       // Job Seekers consolidation: /jobs + /apply merged into /job-seekers
       { source: '/jobs', destination: '/job-seekers#open-positions', permanent: true },
       { source: '/apply', destination: '/job-seekers#submit-application', permanent: true },

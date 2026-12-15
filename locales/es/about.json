@@ -71,7 +71,8 @@
     "austin": { "city": "Austin, TX", "tag": "Central TX", "desc": "Sirviendo Austin, Round Rock, Cedar Park y el corredor manufacturero del centro de Texas." },
     "tampa": { "city": "Tampa, FL", "tag": "Tampa Bay", "desc": "Cubriendo Tampa, Clearwater, St. Petersburg y el mercado industrial de Tampa Bay." },
     "sanJose": { "city": "San Jose, CA", "tag": "Silicon Valley", "desc": "Personal de manufactura electr\u00f3nica para San Jose, Santa Clara, Milpitas y Fremont." },
-    "phoenix": { "city": "Phoenix, AZ", "tag": "Suroeste", "desc": "Sirviendo Phoenix, Tempe, Mesa y Chandler con personal industrial y de almac\u00e9n." }
+    "phoenix": { "city": "Phoenix, AZ", "tag": "Suroeste", "desc": "Sirviendo Phoenix, Tempe, Mesa y Chandler con personal industrial y de almac\u00e9n." },
+    "cincinnati": { "city": "Cincinnati, OH", "tag": "Zona CVG", "desc": "Sirviendo al \u00e1rea de Cincinnati y el norte de Kentucky desde Florence, KY, con personal de almac\u00e9n, log\u00edstica e industria ligera." }
   },
   "industriesOverview": {
     "eyebrow": "Industrias que Servimos",

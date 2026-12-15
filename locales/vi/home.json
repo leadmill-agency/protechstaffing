@@ -6,7 +6,7 @@
     "ctaPrimary": "Yêu Cầu Nhân Sự",
     "ctaRequest1095C": "Yêu Cầu Mẫu Thuế 1095-C",
     "ctaSecondary": "Tìm Việc Làm",
-    "statChipValue": "36h",
+    "statChipValue": "48h",
     "statChipLabel": "thời gian trung bình tìm ứng viên đầu tiên",
     "operatingIn": "Hoạt động tại",
     "cities": {
@@ -25,7 +25,7 @@
       "label": "Nhân viên đã bố trí"
     },
     "avgTime": {
-      "number": "36h",
+      "number": "48h",
       "label": "Thời gian trung bình tìm ứng viên đầu tiên"
     },
     "fillRate": {

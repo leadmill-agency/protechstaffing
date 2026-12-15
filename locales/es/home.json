@@ -6,7 +6,7 @@
     "ctaPrimary": "Solicitar Trabajadores",
     "ctaRequest1095C": "Solicitar Formulario de Impuestos 1095-C",
     "ctaSecondary": "Buscar Empleos",
-    "statChipValue": "36h",
+    "statChipValue": "48h",
     "statChipLabel": "tiempo promedio al primer candidato",
     "operatingIn": "Operando en",
     "cities": {
@@ -25,7 +25,7 @@
       "label": "Trabajadores colocados"
     },
     "avgTime": {
-      "number": "36h",
+      "number": "48h",
       "label": "Tiempo promedio al primer candidato"
     },
     "fillRate": {

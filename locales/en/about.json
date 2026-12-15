@@ -71,7 +71,8 @@
     "austin": { "city": "Austin, TX", "tag": "Central TX", "desc": "Serving Austin, Round Rock, Cedar Park, and the Central Texas manufacturing corridor." },
     "tampa": { "city": "Tampa, FL", "tag": "Tampa Bay", "desc": "Covering Tampa, Clearwater, St. Petersburg, and the Tampa Bay industrial market." },
     "sanJose": { "city": "San Jose, CA", "tag": "Silicon Valley", "desc": "Electronics manufacturing staffing for San Jose, Santa Clara, Milpitas, and Fremont." },
-    "phoenix": { "city": "Phoenix, AZ", "tag": "Southwest", "desc": "Serving Phoenix, Tempe, Mesa, and Chandler with industrial and warehouse staffing." }
+    "phoenix": { "city": "Phoenix, AZ", "tag": "Southwest", "desc": "Serving Phoenix, Tempe, Mesa, and Chandler with industrial and warehouse staffing." },
+    "cincinnati": { "city": "Cincinnati, OH", "tag": "CVG Area", "desc": "Serving Greater Cincinnati and Northern Kentucky from Florence, KY, with warehouse, logistics, and light industrial staffing." }
   },
   "industriesOverview": {
     "eyebrow": "Industries We Serve",
