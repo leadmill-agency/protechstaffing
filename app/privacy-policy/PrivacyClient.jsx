@@ -1,5 +1,6 @@
 'use client'
 
+import Link from 'next/link'
 import { useTranslation } from 'react-i18next'
 
 export default function PrivacyClient() {
@@ -35,6 +36,12 @@ export default function PrivacyClient() {
           <div className="mt-12 pt-8 border-t border-fog">
             <h2 className="text-sig-blue font-semibold text-xl mb-3">{t('sms.heading')}</h2>
             <p className="text-steel text-base leading-relaxed">{t('sms.body')}</p>
+            <p className="text-steel text-base leading-relaxed mt-4">{t('sms.sharing')}</p>
+            <p className="text-base leading-relaxed mt-4">
+              <Link href="/sms-terms" className="underline underline-offset-2 font-medium text-sig-blue hover:text-ind-green transition-colors">
+                {t('sms.termsLink')}
+              </Link>
+            </p>
           </div>
         </div>
       </section>

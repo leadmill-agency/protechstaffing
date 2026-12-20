@@ -68,3 +68,4 @@ The site is available in English, Spanish, and Vietnamese at the same URLs.
 - [About Pro-Tech](https://www.protechstaffing.com/about)
 - [Editorial policy](https://www.protechstaffing.com/editorial-policy): how guides are written and checked
 - [Privacy policy](https://www.protechstaffing.com/privacy-policy)
+- [SMS terms](https://www.protechstaffing.com/sms-terms)

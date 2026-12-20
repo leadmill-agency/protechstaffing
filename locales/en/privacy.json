@@ -20,6 +20,8 @@
   ],
   "sms": {
     "heading": "Text Messaging Terms & Conditions",
-    "body": "By texting START to 469-632-8854 you are agreeing to receive informational text messages (e.g. job notices, onboarding updates, appointment notifications) from Pro-Tech Staffing Services. Msg. & data rates may apply. Msg frequency varies. Unsubscribe at any time by replying STOP. Reply HELP for help."
+    "body": "By texting START to 469-632-8854 you are agreeing to receive informational text messages (e.g. job notices, onboarding updates, appointment notifications) from Pro-Tech Staffing Services. Msg. & data rates may apply. Msg frequency varies. Unsubscribe at any time by replying STOP. Reply HELP for help.",
+    "sharing": "Mobile information will not be shared with third parties or affiliates for marketing or promotional purposes. Text messaging opt-in data and consent will not be shared with any third parties.",
+    "termsLink": "Read our SMS terms"
   }
 }
