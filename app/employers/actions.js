@@ -1,6 +1,7 @@
 'use server'
 
 import { Resend } from 'resend'
+import { sendFormEmail } from '@/lib/formEmail'
 
 // INTERIM (Jul 1 2026): Resend's sandbox sender (onboarding@resend.dev) can only
 // deliver to the Resend account owner — NOT to an external address like Mimi's.
@@ -46,6 +47,21 @@ export async function submitStaffingRequest(_prevState, formData) {
 
   if (Object.keys(errors).length) {
     return { ok: false, errors, message: 'Please complete all required fields.' }
+  }
+
+  // In-house delivery (off until the domain is verified; see lib/formEmail.js).
+  // If it is off or fails, we carry on to Formspree below.
+  if (
+    await sendFormEmail({
+      tag: 'staffing-request',
+      heading: 'New Staffing Request',
+      source: 'Employers page',
+      subject: `New staffing request from ${name} (${company})`,
+      replyTo: email,
+      rows: [['Name', name], ['Company', company], ['Phone', phone], ['Email', email], ['Staffing needs', message]],
+    })
+  ) {
+    return { ok: true, message: 'Thanks — we\'ll be in touch within one business day.' }
   }
 
   // Preferred path: Formspree — stores every submission in a dashboard AND emails
