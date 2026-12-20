@@ -35,6 +35,8 @@ export async function submitContactInquiry(_prevState, formData) {
   const phone = String(formData.get('phone') ?? '').trim()
   const inquiryType = String(formData.get('inquiryType') ?? 'general').trim()
   const message = String(formData.get('message') ?? '').trim()
+  // Texting consent checkbox (optional, unchecked by default).
+  const smsConsent = formData.get('smsConsent') ? 'Yes' : 'No'
 
   const errors = {}
   if (!name) errors.name = 'Required'
@@ -49,7 +51,7 @@ export async function submitContactInquiry(_prevState, formData) {
 
   // In-house delivery: site -> Zapier -> Google Sheet row + email (see
   // lib/formEmail.js). If it is off or fails, we carry on to Formspree below.
-  if (await sendFormToZapier({ tag: 'contact', form: 'Contact', fields: { name, company, phone, email, inquiryType, message } })) {
+  if (await sendFormToZapier({ tag: 'contact', form: 'Contact', fields: { name, company, phone, email, inquiryType, message, smsConsent } })) {
     return { ok: true, message: 'Thanks — we\'ll be in touch within one business day.' }
   }
 
@@ -63,7 +65,7 @@ export async function submitContactInquiry(_prevState, formData) {
       const res = await fetch(formspreeEndpoint, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
-        body: JSON.stringify({ name, company, phone, email, inquiryType, message, _subject: `New contact inquiry from ${name}` }),
+        body: JSON.stringify({ name, company, phone, email, inquiryType, message, smsConsent, _subject: `New contact inquiry from ${name}` }),
       })
       if (res.ok) return { ok: true, message: 'Thanks — we\'ll be in touch within one business day.' }
       console.error('[contact] Formspree error:', res.status, await res.text().catch(() => ''))

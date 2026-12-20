@@ -4,6 +4,7 @@ import { useActionState, useRef, useEffect } from 'react'
 import { useTranslation } from 'react-i18next'
 import { submitContactInquiry } from './actions'
 import icons from '@/components/icons'
+import SmsConsent from '@/components/SmsConsent'
 import { trackEvent } from '@/lib/analytics'
 
 const initialState = { ok: null, errors: {}, message: '' }
@@ -40,6 +41,8 @@ export default function ContactForm() {
         <Field label={t('form.email')} name="email" type="email" required state={state} />
         <Field label={t('form.phone')} name="phone" type="tel" state={state} />
       </div>
+
+      <SmsConsent />
 
       <div className="mb-4">
         <fieldset>

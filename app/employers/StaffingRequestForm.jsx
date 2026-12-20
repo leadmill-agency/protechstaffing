@@ -4,6 +4,7 @@ import { useActionState, useRef, useEffect } from 'react'
 import { useTranslation } from 'react-i18next'
 import { submitStaffingRequest } from './actions'
 import icons from '@/components/icons'
+import SmsConsent from '@/components/SmsConsent'
 import { trackEvent } from '@/lib/analytics'
 
 const initialState = { ok: null, errors: {}, message: '' }
@@ -40,6 +41,8 @@ export default function StaffingRequestForm() {
         <Field label={t('form.phone')} name="phone" type="tel" required state={state} />
         <Field label={t('form.email')} name="email" type="email" required state={state} />
       </div>
+
+      <SmsConsent />
 
       <div className="mb-4">
         <label className="block text-xs font-semibold text-carbon mb-1.5">
