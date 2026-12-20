@@ -1,7 +1,7 @@
 'use server'
 
 import { Resend } from 'resend'
-import { sendFormEmail } from '@/lib/formEmail'
+import { sendFormToZapier } from '@/lib/formEmail'
 
 // INTERIM (Jul 1 2026): Resend's sandbox sender (onboarding@resend.dev) can only
 // deliver to the Resend account owner — NOT to an external address like Mimi's.
@@ -47,18 +47,9 @@ export async function submitContactInquiry(_prevState, formData) {
     return { ok: false, errors, message: 'Please complete all required fields.' }
   }
 
-  // In-house delivery (off until the domain is verified; see lib/formEmail.js).
-  // If it is off or fails, we carry on to Formspree below.
-  if (
-    await sendFormEmail({
-      tag: 'contact',
-      heading: 'New Contact Inquiry',
-      source: 'Contact page',
-      subject: `New contact inquiry from ${name}`,
-      replyTo: email,
-      rows: [['Name', name], ['Company', company], ['Email', email], ['Phone', phone], ['Inquiry type', inquiryType], ['Message', message]],
-    })
-  ) {
+  // In-house delivery: site -> Zapier -> Google Sheet row + email (see
+  // lib/formEmail.js). If it is off or fails, we carry on to Formspree below.
+  if (await sendFormToZapier({ tag: 'contact', form: 'Contact', fields: { name, company, phone, email, inquiryType, message } })) {
     return { ok: true, message: 'Thanks — we\'ll be in touch within one business day.' }
   }
 
