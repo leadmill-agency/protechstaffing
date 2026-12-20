@@ -43,14 +43,15 @@ GSC + GA4 wired May 2026.
 - GA4 (`NEXT_PUBLIC_GA4_MEASUREMENT_ID`) + GSC verification (`NEXT_PUBLIC_GSC_VERIFICATION`) via Vercel env vars
 - 5 conversion events: phone_call_click, find_jobs_click, application_iframe_view, form_submit (employers + contact)
 - Schema: LocalBusiness + EmploymentAgency in layout, FAQPage on city pages, BlogPosting on posts
-- Resend wired for forms → `mylinh.tieu@protechstaffing.com`
+- Forms (contact + employers): server actions post to a private Zapier address (`FORM_WEBHOOK_URL`, Vercel env only, never in code) via `lib/formEmail.js`. Zapier adds a row to a Google Sheet and emails `mylinh.tieu@protechstaffing.com`, cc Rameel. Formspree (`FORMSPREE_*_ENDPOINT`) is the fallback if Zapier refuses. A message starting with `[TEST]` emails Rameel only. Resend is not used.
+- Texting consent checkbox on both forms: `components/SmsConsent.jsx` (unticked by default, not required, wording agreed with Pro-Tech — don't reword). `/sms-terms` page and SMS section in the privacy policy.
+- Job application = Pro-Tech's Avionté form in an iframe on `/job-seekers`. It must stay and can't be edited from this repo.
 - Blog at `/blog` with markdown posts in `content/blog/`
 - 6 city pages at `/locations/[slug]` with Market Snapshot section (unique 200+ word per-market content)
 - Sitemap + robots wired
 
 ## Parked items (waiting on others)
 
-- Resend domain verification (DNS — Mylinh + Eric)
 - ZipRecruiter inline listings whitelist (ZR support — Mylinh)
 - Maps rank tracker tool (budget decision)
 
